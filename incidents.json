@@ -1,5 +1,12 @@
 [
   {
+    "id": 2968,
+    "url": "https://status.heroku.com/incidents/2968",
+    "date": "2026-11-19T23:30:00.000Z",
+    "title": "Heroku Status is now available on Salesforce Trust",
+    "downtime": []
+  },
+  {
     "id": 2967,
     "url": "https://status.heroku.com/incidents/2967",
     "date": "2026-11-11T18:16:00.000Z",
